@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <body>
+        <label>Enter a Number 1</label>
+        <input type="number" id="data1">
+        <label>Enter a Number 2</label>
+        <input type="number"  id="data2">
+        <label>Enter a Operation</label>
+        <input type="text" id="input">
+        <button onclick="demo()">Click </button>
+        <script>
+            function demo(){
+                var a=document.getElementById("data1").value;
+                console.log(a);
+                 var b=document.getElementById("data2").value;
+                console.log(b); 
+                var c=document.getElementById("input").value;
+                console.log(c);
+                if(c=="Addition"){
+                    console.log(a+b))
+                }
+                else if(c=="Subtraction"){
+                    console.log(a-b)
+                }else if(c=="Multiplication"){
+                    console.log(a*b)
+                }else if(c=="Division"){
+                    console.log(a/b)
+                }
+            }
+    </script>
+    </body>
+</html>

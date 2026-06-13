@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head> 
+    <title>Service</title>
+    <style>
+        .container{
+            position: relative;
+            width: 25%;
+        }
+        .image{
+            display:block;
+            width: 50px;
+            height:auto;
+            }
+        .list{
+            display: flex;
+            flex-direction: column;
+            gap:10px;
+            font-size:x-large;
+            position:absolute;
+            top:20px;
+            left:20px;
+            background-color:rbga(0,0,0,0.5);
+            color: black;
+            padding: 10px;
+            list-style-type: square;
+        }
+        .tab{
+            display:flex;
+            flex-direction:column;
+            gap:15px;
+        }
+        .tab button{
+            padding:10px;
+            cursor:pointer;
+        }
+        .navbar ul{
+            list-style-type: none;
+            display:contents;
+            gap:25px;}
+    </style>
+    </head>
+    <body>
+        <div class="container">
+        <img src="plane.png" alt="airplane">
+        
+         </div>
+        <div class="list">
+            <center>
+            <h2>Our NRI Services</h2>
+            </center>
+            <p>Service</p>
+            <p>Travel & Tourism Guidance </p>
+            <p>Medical Service</p>
+            <p>Education Service</p>
+            <p>Certificate & Document Service</p>
+            <button class="tab" onclick="openTab('PM Service')">Property Management Srvice</button>
+            <button class="tab" onclick="openTab('Other Service')">Other Service</button>
+    </div> 
+    <div id="Ser" class="content">
+    <h3>Service</h3>
+    <p>Fast, reliable, and secure courier services designed for NRIs...</p>
+    <button>Book Now</button>
+</div>
+
+<div id="TT Guidance" class="content"> 
+    <h3>Travel & Tourism Guidance</h3>
+    <p>TWe make travel easy for NRIs — guiding you through visa procedures, flight reservations 
+        and all travel formalities with expert care.</p>
+    <button>Book Now</button>
+    </div>
+<div id="Medi Service" class="content">
+    <h3>Medical Suport Services</h3>
+    <p>We make travel easy for NRIs — guiding you through visa procedures, flight reservations 
+        and all travel formalities with expert care.</p>
+    <button>Book Now</button>
+</div>
+<div id="Education Service" class="content">
+    <h3>Educational Service</h3>
+    <p>Helping NRIs manage educational documents, including transcripts, degree certificates 
+        and mark sheets — all handled with care and authenticity in Tamil Nadu</p>
+    <button>Book Now</button>
+</div>
+<div id="CD Service" class="content">
+    <h3>Certificate & Document Services</h3>
+    <p>We assist NRIs in Tamil Nadu in obtaining birth, marriage, or educational certificates through 
+        verified government channels with quick 
+        and secure processing.</p>
+    <button>Book Now</button>
+</div>
+<div id="PM Service" class="content">
+    <h3>Property Management Service</h3>
+    <p>We help NRIs in Tamil Nadu manage, rent, and maintain their 
+        properties through trusted local teams ensuring complete transparency and care.</p>
+    <button>Book Now</button>
+</div>
+<div id="Other Service" class="content">
+    <h3>Other Service</h3>
+    <p>We offer personalized NRI support. We understand that every NRI has unique needs. That's why we 
+        offer flexible, reliable, and personalized support beyond our listed services. Whether it's a legal task, personal request, or a custom requirement, 
+        our team in Tamil Nadu can take care of it for you with complete trust and transparency.</p>
+    <button>Book Now</button>
+</div>
+</body>
